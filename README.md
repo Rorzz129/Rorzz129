@@ -39,7 +39,6 @@
 <p>
 
 <img src="https://skillicons.dev/icons?i=python,js"/>
-<img src="https://skillicons.dev/icons?i=mysql"/>
 
 ---
 
