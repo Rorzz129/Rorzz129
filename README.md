@@ -1,10 +1,10 @@
 <div align="center">
 
-# 👋 Salut, moi c'est Ton Nom
+# Salut, moi c'est RORZ ou OFFSET
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Développeur+Full+Stack;Passionné+de+CyberSécurité;Open+Source+Contributor;Toujours+en+train+d'apprendre+🚀" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visiteurs&color=blueviolet&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=OFFSET&label=Visiteurs&color=blueviolet&style=for-the-badge" />
 
 </div>
 
