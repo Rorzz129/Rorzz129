@@ -1,26 +1,16 @@
 <div align="center">
 
-# Salut, moi c'est RORZ ou OFFSET
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Développeur+Full+Stack;Passionné+de+CyberSécurité;Open+Source+Contributor;Toujours+en+train+d'apprendre+🚀" alt="Typing SVG" />
-
-<img src="https://komarev.com/ghpvc/?username=OFFSET&label=Visiteurs&color=blueviolet&style=for-the-badge" />
+# hello ! im RORZ or OFFSET
 
 </div>
 
 ---
 
-# 💫 À propos de moi
+# 💫 About me
 
-- 🎓 Développeur passionné
-- 💻 J'aime créer des applications modernes
-- 🌱 J'apprends actuellement :
-  - Docker
-  - Kubernetes
-  - DevOps
-  - IA
-- 🔥 Toujours motivé à apprendre de nouvelles technologies
-- ⚡ Fun fact : je passe plus de temps sur VS Code que sur Netflix 😂
+-  Dév Python
+-  "OSINTER"
+-  Pentester WEB
 
 ---
 
@@ -28,8 +18,8 @@
 
 <p align="center">
 
-<a href="https://linkedin.com/in/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<a href="https://www.tiktok.com/@commiel161">
+<img src="https://img.shields.io/badge/Tiktok-0077B5?style=for-the-badge&logo=Tiktok"/>
 </a>
 
 <a href="https://twitter.com/YOUR_USERNAME">
