@@ -16,8 +16,6 @@
 
 # 🌐 FIND ME ON : 
 
-<p align="center">
-
 <a href="https://www.tiktok.com/@commiel161">
 <img src="https://img.shields.io/badge/Tiktok-0077B5?style=for-the-badge&logo=Tiktok"/>
 </a>
