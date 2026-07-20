@@ -8,7 +8,7 @@
 
 # 💫 About me
 
--  Dév Python
+-  Dév Python - [learning phase]
 -  "OSINTER"
 -  Pentester WEB
 
